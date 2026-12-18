@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "buildCommand": "bash build.sh",
+  "outputDirectory": "dist",
+  "cleanUrls": true
+}
